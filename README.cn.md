@@ -14,12 +14,12 @@ x install wego
 
 ## 代码洞察
 
-合计: **16,264** 行代码（覆盖前 5 种语言、共 **87** 个文件）。
+合计: **16,291** 行代码（覆盖前 5 种语言、共 **87** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 12,653 | 190 | 1,259 | 73 |
-| Html | 1,295 | 11 | 74 | 1 |
+| Go | 12,678 | 198 | 1,261 | 73 |
+| Html | 1,297 | 11 | 74 | 1 |
 | Css | 1,036 | 23 | 176 | 1 |
 | Json | 689 | 0 | 0 | 11 |
 | JavaScript | 591 | 10 | 71 | 1 |
@@ -41,41 +41,41 @@ x install wego
 
 ## 发布
 
-- **最新版本**: `3.0` (2026-12-20)
-- **最近提交**: 2026-12-20
+- **最新版本**: `3.0.1` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 8,581 · **Fork**: 505 · **开放 issue**: 137 · **贡献者**: 39
+- **Star**: 8,583 · **Fork**: 506 · **开放 issue**: 137 · **贡献者**: 40
 
 ## 累计统计
 
-- **发布数**: 6 · **已合并 PR**: 103 · **开放 PR**: 0 · **已关闭 issue**: 137 · **开放 issue**: 0 · **提交数**: 275
+- **发布数**: 7 · **已合并 PR**: 105 · **开放 PR**: 0 · **已关闭 issue**: 137 · **开放 issue**: 0 · **提交数**: 277
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 54 | 0 | 0 | 0 | 77 |
-| last60d | 2026-10-22 | 1 | 56 | 0 | 0 | 0 | 77 |
-| 90d | 2026-09-22 | 1 | 59 | 0 | 2 | 0 | 77 |
-| last180d | 2026-06-24 | 1 | 60 | 0 | 3 | 0 | 82 |
-| 360d | 2025-12-26 | 2 | 77 | 0 | 7 | 0 | 105 |
-| last720d | 2024-12-31 | 2 | 80 | 0 | 10 | 0 | 106 |
+| 30d | 2026-11-22 | 2 | 56 | 0 | 0 | 0 | 79 |
+| last60d | 2026-10-23 | 2 | 58 | 0 | 0 | 0 | 79 |
+| 90d | 2026-09-23 | 2 | 61 | 0 | 2 | 0 | 79 |
+| last180d | 2026-06-25 | 2 | 62 | 0 | 3 | 0 | 84 |
+| 360d | 2025-12-27 | 3 | 79 | 0 | 7 | 0 | 107 |
+| last720d | 2025-01-01 | 3 | 82 | 0 | 10 | 0 | 108 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [SHA256SUMS](https://github.com/schachmat/wego/releases/download/3.0/SHA256SUMS) | 660 B | `other` |
-| [wego_3.0_darwin_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0/wego_3.0_darwin_amd64.tar.gz) | 3.1 MiB | `native/darwin/x64` |
-| [wego_3.0_darwin_arm64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0/wego_3.0_darwin_arm64.tar.gz) | 2.8 MiB | `native/darwin/arm64` |
-| [wego_3.0_freebsd_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0/wego_3.0_freebsd_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
-| [wego_3.0_linux_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0/wego_3.0_linux_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
-| [wego_3.0_linux_arm64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0/wego_3.0_linux_arm64.tar.gz) | 2.7 MiB | `native/linux/arm64` |
-| [wego_3.0_windows_amd64.zip](https://github.com/schachmat/wego/releases/download/3.0/wego_3.0_windows_amd64.zip) | 3.1 MiB | `native/win/x64` |
-| [wego_3.0_windows_arm64.zip](https://github.com/schachmat/wego/releases/download/3.0/wego_3.0_windows_arm64.zip) | 2.8 MiB | `native/win/arm64` |
+| [SHA256SUMS](https://github.com/schachmat/wego/releases/download/3.0.1/SHA256SUMS) | 674 B | `other` |
+| [wego_3.0.1_darwin_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_darwin_amd64.tar.gz) | 3.1 MiB | `native/darwin/x64` |
+| [wego_3.0.1_darwin_arm64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_darwin_arm64.tar.gz) | 2.8 MiB | `native/darwin/arm64` |
+| [wego_3.0.1_freebsd_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_freebsd_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
+| [wego_3.0.1_linux_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_linux_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
+| [wego_3.0.1_linux_arm64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_linux_arm64.tar.gz) | 2.7 MiB | `native/linux/arm64` |
+| [wego_3.0.1_windows_amd64.zip](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_windows_amd64.zip) | 3.1 MiB | `native/win/x64` |
+| [wego_3.0.1_windows_arm64.zip](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_windows_arm64.zip) | 2.8 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ wego 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:27:45Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:38:37Z._
