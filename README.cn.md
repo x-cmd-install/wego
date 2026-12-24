@@ -47,7 +47,7 @@ x install wego
 
 ## 流行度
 
-- **Star**: 8,585 · **Fork**: 506 · **开放 issue**: 137 · **贡献者**: 40
+- **Star**: 8,586 · **Fork**: 506 · **开放 issue**: 137 · **贡献者**: 40
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install wego
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 56 | 0 | 0 | 0 | 79 |
-| last60d | 2026-10-24 | 2 | 58 | 0 | 0 | 0 | 79 |
-| 90d | 2026-09-24 | 2 | 61 | 0 | 2 | 0 | 79 |
-| last180d | 2026-06-26 | 2 | 62 | 0 | 3 | 0 | 84 |
-| 360d | 2025-12-28 | 3 | 79 | 0 | 7 | 0 | 107 |
-| last720d | 2025-01-02 | 3 | 82 | 0 | 10 | 0 | 108 |
+| 30d | 2026-11-24 | 2 | 56 | 0 | 0 | 0 | 79 |
+| last60d | 2026-10-25 | 2 | 58 | 0 | 0 | 0 | 79 |
+| 90d | 2026-09-25 | 2 | 61 | 0 | 2 | 0 | 79 |
+| last180d | 2026-06-27 | 2 | 62 | 0 | 3 | 0 | 84 |
+| 360d | 2025-12-29 | 3 | 79 | 0 | 7 | 0 | 107 |
+| last720d | 2025-01-03 | 3 | 82 | 0 | 10 | 0 | 108 |
 
 ## Release 资产
 
@@ -77,6 +77,21 @@ x install wego
 | [wego_3.0.1_windows_amd64.zip](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_windows_amd64.zip) | 3.1 MiB | `native/win/x64` |
 | [wego_3.0.1_windows_arm64.zip](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_windows_arm64.zip) | 2.8 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/wego) 上共有 **52** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**48** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.4` | ⚠️ outdated |
+| Debian 14 | `2.4` | ⚠️ outdated |
+| Debian 13 | `2.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.3` | ⚠️ outdated |
+| Homebrew | `3.0.1` | ✅ latest |
+| Nix unstable | `2.4` | ⚠️ outdated |
+| Void | `2.4` | ⚠️ outdated |
+| Alpine edge | `2.4` | ⚠️ outdated |
+
 ## 改进这些数据
 
 wego 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `wego` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +101,4 @@ wego 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:02:08Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:05:28Z._
