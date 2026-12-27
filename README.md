@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,587 · **Forks**: 506 · **Open issues**: 137 · **Contributors**: 40
+- **Stars**: 8,587 · **Forks**: 507 · **Open issues**: 137 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 105 · **Open PRs**: 0 · **Closed issues**: 137 · **Open issues**: 0 · **Commits**: 277
+- **Releases**: 7 · **Merged PRs**: 105 · **Open PRs**: 1 · **Closed issues**: 137 · **Open issues**: 0 · **Commits**: 277
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 56 | 0 | 0 | 0 | 79 |
-| last60d | 2026-10-27 | 2 | 58 | 0 | 0 | 0 | 79 |
-| 90d | 2026-09-27 | 2 | 60 | 0 | 2 | 0 | 79 |
-| last180d | 2026-06-29 | 2 | 62 | 0 | 3 | 0 | 84 |
-| 360d | 2025-12-31 | 3 | 79 | 0 | 7 | 0 | 107 |
-| last720d | 2025-01-05 | 3 | 82 | 0 | 10 | 0 | 108 |
+| 30d | 2026-11-27 | 2 | 56 | 1 | 0 | 0 | 79 |
+| last60d | 2026-10-28 | 2 | 58 | 1 | 0 | 0 | 79 |
+| 90d | 2026-09-28 | 2 | 60 | 1 | 2 | 0 | 79 |
+| last180d | 2026-06-30 | 2 | 62 | 1 | 3 | 0 | 84 |
+| 360d | 2026-01-01 | 3 | 77 | 1 | 7 | 0 | 107 |
+| last720d | 2025-01-06 | 3 | 82 | 1 | 10 | 0 | 108 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for wego lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:44:48Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:43:35Z._
