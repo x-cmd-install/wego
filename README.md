@@ -14,12 +14,12 @@ x install wego
 
 ## Code insight
 
-Total: **16,291** lines of code across **87** files in the top 5 languages.
+Total: **16,563** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 12,678 | 198 | 1,261 | 73 |
-| Html | 1,297 | 11 | 74 | 1 |
+| Go | 12,944 | 223 | 1,279 | 73 |
+| Html | 1,303 | 11 | 74 | 1 |
 | Css | 1,036 | 23 | 176 | 1 |
 | Json | 689 | 0 | 0 | 11 |
 | JavaScript | 591 | 10 | 71 | 1 |
@@ -41,41 +41,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.0.1` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Latest**: `3.1` (2026-12-27)
+- **Last commit**: 2026-12-27
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 8,587 · **Forks**: 507 · **Open issues**: 137 · **Contributors**: 40
+- **Stars**: 8,587 · **Forks**: 507 · **Open issues**: 137 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 105 · **Open PRs**: 1 · **Closed issues**: 137 · **Open issues**: 0 · **Commits**: 277
+- **Releases**: 8 · **Merged PRs**: 106 · **Open PRs**: 0 · **Closed issues**: 137 · **Open issues**: 0 · **Commits**: 279
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 56 | 1 | 0 | 0 | 79 |
-| last60d | 2026-10-28 | 2 | 58 | 1 | 0 | 0 | 79 |
-| 90d | 2026-09-28 | 2 | 60 | 1 | 2 | 0 | 79 |
-| last180d | 2026-06-30 | 2 | 62 | 1 | 3 | 0 | 84 |
-| 360d | 2026-01-01 | 3 | 77 | 1 | 7 | 0 | 107 |
-| last720d | 2025-01-06 | 3 | 82 | 1 | 10 | 0 | 108 |
+| 30d | 2026-11-28 | 3 | 57 | 0 | 0 | 0 | 81 |
+| last60d | 2026-10-29 | 3 | 59 | 0 | 0 | 0 | 81 |
+| 90d | 2026-09-29 | 3 | 61 | 0 | 1 | 0 | 81 |
+| last180d | 2026-07-01 | 3 | 63 | 0 | 3 | 0 | 86 |
+| 360d | 2026-01-02 | 4 | 78 | 0 | 7 | 0 | 109 |
+| last720d | 2025-01-07 | 4 | 83 | 0 | 10 | 0 | 110 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [SHA256SUMS](https://github.com/schachmat/wego/releases/download/3.0.1/SHA256SUMS) | 674 B | `other` |
-| [wego_3.0.1_darwin_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_darwin_amd64.tar.gz) | 3.1 MiB | `native/darwin/x64` |
-| [wego_3.0.1_darwin_arm64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_darwin_arm64.tar.gz) | 2.8 MiB | `native/darwin/arm64` |
-| [wego_3.0.1_freebsd_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_freebsd_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
-| [wego_3.0.1_linux_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_linux_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
-| [wego_3.0.1_linux_arm64.tar.gz](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_linux_arm64.tar.gz) | 2.7 MiB | `native/linux/arm64` |
-| [wego_3.0.1_windows_amd64.zip](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_windows_amd64.zip) | 3.1 MiB | `native/win/x64` |
-| [wego_3.0.1_windows_arm64.zip](https://github.com/schachmat/wego/releases/download/3.0.1/wego_3.0.1_windows_arm64.zip) | 2.8 MiB | `native/win/arm64` |
+| [SHA256SUMS](https://github.com/schachmat/wego/releases/download/3.1/SHA256SUMS) | 660 B | `other` |
+| [wego_3.1_darwin_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_darwin_amd64.tar.gz) | 3.1 MiB | `native/darwin/x64` |
+| [wego_3.1_darwin_arm64.tar.gz](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_darwin_arm64.tar.gz) | 2.8 MiB | `native/darwin/arm64` |
+| [wego_3.1_freebsd_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_freebsd_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
+| [wego_3.1_linux_amd64.tar.gz](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_linux_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
+| [wego_3.1_linux_arm64.tar.gz](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_linux_arm64.tar.gz) | 2.7 MiB | `native/linux/arm64` |
+| [wego_3.1_windows_amd64.zip](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_windows_amd64.zip) | 3.1 MiB | `native/win/x64` |
+| [wego_3.1_windows_arm64.zip](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_windows_arm64.zip) | 2.8 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for wego lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:43:35Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:11:58Z._
