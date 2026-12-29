@@ -1,59 +1,26 @@
-- repo: raspbian_testing
-  subrepo: main
+- repo: nix_stable_25_11
   srcname: wego
-  binnames:
-    - wego
-  visiblename: wego
-  version: "2.4"
-  origversion: 2.4-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - pkern@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: wego
-  binnames:
-    - wego
   visiblename: wego
   version: "2.3"
-  origversion: 2.3-2
+  origversion: null
   status: outdated
+  summary: Weather app for the terminal
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - pkern@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: wego
-  binnames:
-    - wego
-  visiblename: wego
-  version: "2.3"
-  origversion: 2.3-2
-  status: outdated
+    - fallback-mnt-nix@repology
+  licenses:
+    - ISC
+- repo: aur
+  srcname: wego-bin
+  binname: wego-bin
+  visiblename: wego-bin
+  version: "3.1"
+  origversion: 3.1-1
+  status: newest
+  summary: Weather app for the terminal
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - pkern@debian.org
-  categories:
-    - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: wego
-  binnames:
-    - wego
-  visiblename: wego
-  version: "2.3"
-  origversion: 2.3-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - pkern@debian.org
-  categories:
-    - utils
+    - dominiquini@aur
+  licenses:
+    - ISC
 - repo: alpine_3_19
   subrepo: community
   srcname: wego
@@ -201,9 +168,9 @@
   srcname: wego
   binname: wego
   visiblename: wego
-  version: "3.0"
-  origversion: 3.0-1
-  status: outdated
+  version: "3.1"
+  origversion: 3.1-1
+  status: newest
   summary: Weather app for the terminal
   maintainers:
     - kordianbruck@aur
@@ -279,25 +246,11 @@
     - pkern@debian.org
   categories:
     - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: wego
-  binnames:
-    - wego
-  visiblename: wego
-  version: "2.3"
-  origversion: 2.3-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - pkern@debian.org
-  categories:
-    - misc
 - repo: freebsd
   srcname: misc/wego
   binname: wego
   visiblename: misc/wego
-  version: 3.0.1
+  version: "3.1"
   origversion: null
   status: newest
   summary: Weather client for the terminal
@@ -331,7 +284,7 @@
 - repo: homebrew
   srcname: wego
   visiblename: wego
-  version: 3.0.1
+  version: "3.1"
   origversion: null
   status: newest
   summary: Weather app for the terminal
@@ -419,17 +372,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - ISC
-- repo: nix_stable_25_11
-  srcname: wego
-  visiblename: wego
-  version: "2.3"
-  origversion: null
-  status: outdated
-  summary: Weather app for the terminal
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - ISC
 - repo: nix_stable_26_05
   srcname: wego
   visiblename: wego
@@ -463,6 +405,76 @@
     - fallback-mnt-nix@repology
   licenses:
     - ISC
+- repo: parrot
+  subrepo: parrot/main
+  srcname: wego
+  binnames:
+    - wego
+  visiblename: wego
+  version: "2.3"
+  origversion: 2.3-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - pkern@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: wego
+  binnames:
+    - wego
+  visiblename: wego
+  version: "2.3"
+  origversion: 2.3-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - pkern@debian.org
+  categories:
+    - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: wego
+  binnames:
+    - wego
+  visiblename: wego
+  version: "2.3"
+  origversion: 2.3-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - pkern@debian.org
+  categories:
+    - utils
+- repo: raspbian_stable
+  subrepo: main
+  srcname: wego
+  binnames:
+    - wego
+  visiblename: wego
+  version: "2.3"
+  origversion: 2.3-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - pkern@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: wego
+  binnames:
+    - wego
+  visiblename: wego
+  version: "2.4"
+  origversion: 2.4-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - pkern@debian.org
+  categories:
+    - misc
 - repo: slackbuilds
   srcname: network/wego
   visiblename: network/wego
@@ -477,7 +489,7 @@
   srcname: wego
   binname: wego
   visiblename: wego
-  version: 3.0.1
+  version: "3.1"
   origversion: null
   status: newest
   summary: weather app for the terminal
@@ -487,8 +499,8 @@
   srcname: wego
   binname: wego
   visiblename: wego
-  version: "2.4"
-  origversion: 2.4-1.fcrawhide
+  version: 3.0.1
+  origversion: 3.0.1-1.fcrawhide
   status: outdated
   summary: weather app for the terminal
   maintainers:
@@ -501,8 +513,8 @@
   srcname: wego
   binname: wego
   visiblename: wego
-  version: "2.4"
-  origversion: 2.4-1.fcrawhide
+  version: 3.0.1
+  origversion: 3.0.1-1.fcrawhide
   status: outdated
   summary: weather app for the terminal
   maintainers:
@@ -515,8 +527,8 @@
   srcname: wego
   binname: wego-debuginfo
   visiblename: wego-debuginfo
-  version: "2.4"
-  origversion: 2.4-1.fcrawhide
+  version: 3.0.1
+  origversion: 3.0.1-1.fcrawhide
   status: outdated
   summary: Debug information for package wego
   maintainers:
@@ -529,8 +541,8 @@
   srcname: wego
   binname: wego-debuginfo
   visiblename: wego-debuginfo
-  version: "2.4"
-  origversion: 2.4-1.fcrawhide
+  version: 3.0.1
+  origversion: 3.0.1-1.fcrawhide
   status: outdated
   summary: Debug information for package wego
   maintainers:
@@ -543,8 +555,8 @@
   srcname: wego
   binname: wego-debugsource
   visiblename: wego-debugsource
-  version: "2.4"
-  origversion: 2.4-1.fcrawhide
+  version: 3.0.1
+  origversion: 3.0.1-1.fcrawhide
   status: outdated
   summary: Debug sources for package wego
   maintainers:
@@ -557,8 +569,8 @@
   srcname: wego
   binname: wego-debugsource
   visiblename: wego-debugsource
-  version: "2.4"
-  origversion: 2.4-1.fcrawhide
+  version: 3.0.1
+  origversion: 3.0.1-1.fcrawhide
   status: outdated
   summary: Debug sources for package wego
   maintainers:
@@ -641,12 +653,24 @@
   srcname: wego
   binname: wego
   visiblename: wego
-  version: "3.0"
-  origversion: 3.0-1
-  status: outdated
+  version: "3.1"
+  origversion: 3.1-1
+  status: newest
   summary: Weather app for the terminal
   maintainers:
     - kordianbruck@aur
+  licenses:
+    - ISC
+- repo: vaur
+  srcname: wego-bin
+  binname: wego-bin
+  visiblename: wego-bin
+  version: "3.1"
+  origversion: 3.1-1
+  status: newest
+  summary: Weather app for the terminal
+  maintainers:
+    - dominiquini@aur
   licenses:
     - ISC
 - repo: void_x86_64

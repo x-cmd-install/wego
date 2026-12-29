@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 660,
       "digest": "sha256:0e427ad62b297431a092628c91a451d9a40073f899e06f487e3202693db12615",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-27T19:20:11Z",
       "updated_at": "2026-12-27T19:20:11Z",
       "browser_download_url": "https://github.com/schachmat/wego/releases/download/3.1/SHA256SUMS"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3165320,
       "digest": "sha256:d17c900b57161951e4c76d3bf2fdc5958b88e85ceb17c489006ebfe11eed6af3",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-27T19:20:11Z",
       "updated_at": "2026-12-27T19:20:11Z",
       "browser_download_url": "https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2840780,
       "digest": "sha256:2b86f08330f950737f458276ad5e0e752566df1e82a1ec4bd7fd9886af641073",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-27T19:20:11Z",
       "updated_at": "2026-12-27T19:20:12Z",
       "browser_download_url": "https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3272559,
       "digest": "sha256:d762e5ae9a7d8cf4f2dffeb826a1586aa30ed301d87b35c6f86e78b096673f86",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-27T19:20:12Z",
       "updated_at": "2026-12-27T19:20:18Z",
       "browser_download_url": "https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_windows_amd64.zip"
