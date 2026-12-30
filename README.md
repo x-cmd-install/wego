@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,587 · **Forks**: 508 · **Open issues**: 137 · **Contributors**: 41
+- **Stars**: 8,586 · **Forks**: 509 · **Open issues**: 137 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 107 · **Open PRs**: 0 · **Closed issues**: 137 · **Open issues**: 0 · **Commits**: 280
+- **Releases**: 8 · **Merged PRs**: 107 · **Open PRs**: 1 · **Closed issues**: 137 · **Open issues**: 0 · **Commits**: 280
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 58 | 0 | 0 | 0 | 82 |
-| last60d | 2026-10-30 | 3 | 60 | 0 | 0 | 0 | 82 |
-| 90d | 2026-09-30 | 3 | 62 | 0 | 1 | 0 | 82 |
-| last180d | 2026-07-02 | 3 | 64 | 0 | 3 | 0 | 87 |
-| 360d | 2026-01-03 | 4 | 79 | 0 | 7 | 0 | 110 |
-| last720d | 2025-01-08 | 4 | 84 | 0 | 10 | 0 | 111 |
+| 30d | 2026-11-30 | 3 | 58 | 1 | 0 | 0 | 82 |
+| last60d | 2026-10-31 | 3 | 60 | 1 | 0 | 0 | 82 |
+| 90d | 2026-10-01 | 3 | 62 | 1 | 1 | 0 | 82 |
+| last180d | 2026-07-03 | 3 | 64 | 1 | 3 | 0 | 87 |
+| 360d | 2026-01-04 | 4 | 79 | 1 | 7 | 0 | 110 |
+| last720d | 2025-01-09 | 4 | 84 | 1 | 10 | 0 | 111 |
 
 ## Release assets
 
@@ -77,21 +77,6 @@ Lowest-scoring checks:
 | [wego_3.1_windows_amd64.zip](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_windows_amd64.zip) | 3.1 MiB | `native/win/x64` |
 | [wego_3.1_windows_arm64.zip](https://github.com/schachmat/wego/releases/download/3.1/wego_3.1_windows_arm64.zip) | 2.8 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **54** distros on [repology.org](https://repology.org/project/wego). **7** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.4` | ⚠️ outdated |
-| Debian 14 | `2.4` | ⚠️ outdated |
-| Debian 13 | `2.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.3` | ⚠️ outdated |
-| Homebrew | `3.1` | ✅ latest |
-| Nix unstable | `2.4` | ⚠️ outdated |
-| Void | `2.4` | ⚠️ outdated |
-| Alpine edge | `2.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for wego lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wego` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +86,4 @@ Install metadata for wego lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:25Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:11:39Z._
